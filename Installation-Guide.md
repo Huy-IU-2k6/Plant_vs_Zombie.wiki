@@ -166,8 +166,6 @@ lwjgl3/build/
 * Mobile/Web targets are **not configured** in this project
 * Cross-platform installers (EXE, DMG, DEB) require additional packaging steps
 
-(See **Build & Packaging** page for details.)
-
 ---
 
 ## 10. Next Steps
