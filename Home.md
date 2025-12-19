@@ -15,6 +15,8 @@ PVZ-style tower defense game built with **Java** + **LibGDX**, designed as an **
 - [[Shovel Tool]]
 - [[Team]]
 - [[Roadmap]]
+- [[Installation Guide]]
+- [[Links]]
 
 ## Quick facts
 - **Genre:** Grid-based tower defense
