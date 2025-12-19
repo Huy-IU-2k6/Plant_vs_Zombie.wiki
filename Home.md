@@ -6,7 +6,7 @@ PVZ-style tower defense game built with **Java** + **LibGDX**, designed as an **
 - [[Getting Started]]
 - [[Gameplay & Rules]]
 - [[Architecture]]
-- [[Project Structure]]
+- [[Packages & Project Structure]]
 - [[Plants]]
 - [[Zombies]]
 - [[Systems & Controllers]]
